@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Uzay Ýstasyonu Radarý</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div id="kumanda-paneli">
+        <label for="ikon-secici">Ýstasyon Görünümü:</label>
+        <select id="ikon-secici">
+            <option value="uydu">Gerçekçi Uydu</option>
+            <option value="roket">Küçük Roket</option>
+            <option value="neon">Neon Nokta</option>
+        </select>
+    </div>
+
+    <div id="bilgi-paneli">
+        <h3>Canlý Radar Verileri</h3>
+        <p>Enlem: <span id="enlem-yazi">-</span></p>
+        <p>Boylam: <span id="boylam-yazi">-</span></p>
+        <p>Anlýk Hýz: <span id="hiz-yazi">-</span> km/s</p>
+    </div>
+
+    <div id="harita"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>

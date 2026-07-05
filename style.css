@@ -1,0 +1,59 @@
+/* Sayfanýn kenarlarýndaki gereksiz beyaz boþluklarý sýfýrlýyoruz */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Harita kutumuzun ekranýn %100'ünü kaplamasýný saðlýyoruz */
+#harita {
+    height: 100vh; /* Ekran yüksekliðinin %100'ü */
+    width: 100%; /* Ekran geniþliðinin %100'ü */
+}
+/* Kumanda panelini haritanýn üzerinde yüzdüreceðimiz ayarlar */
+#kumanda-paneli {
+    position: absolute; /* Kutuyu sayfa akýþýndan kopar, serbest býrak dedik */
+    top: 20px; /* Ekranýn üstünden 20 piksel aþaðý indir */
+    right: 20px; /* Ekranýn saðýndan 20 piksel sola çek */
+    z-index: 1000; /* Haritanýn altýnda ezilmemesi için katman sýrasýný en üste aldýk */
+    /* Görsellik ayarlarý (Makyaj) */
+    background-color: rgba(255, 255, 255, 0.9); /* Hafif þeffaf beyaz arka plan */
+    padding: 10px 15px; /* Kutunun içindeki yazýlarla kenarlarý arasýna boþluk */
+    border-radius: 8px; /* Kutunun köþelerini yuvarlat */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3); /* Kutunun altýna hafif bir gölge ver */
+    font-family: Arial, sans-serif; /* Yazý tipini düzelt */
+}
+
+/* Açýlýr menünün kendi içindeki tasarýmý */
+#ikon-secici {
+    padding: 5px;
+    margin-left: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Bilgi panelini ekranýn sol alt köþesine sabitleyen kodlar */
+#bilgi-paneli {
+    position: absolute; /* Yerçekiminden kurtar */
+    bottom: 30px; /* Ekranýn altýndan 30 piksel yukarý kaldýr */
+    left: 20px; /* Ekranýn solundan 20 piksel saða çek */
+    z-index: 1000; /* Haritanýn üstünde dursun */
+    /* Radar havasý vermek için koyu ve þeffaf bir tasarým */
+    background-color: rgba(0, 0, 0, 0.75); /* Koyu þeffaf arka plan */
+    color: #00ffcc; /* Parlak neon yeþil/mavi yazý rengi */
+    padding: 15px;
+    border-radius: 8px;
+    font-family: monospace; /* Yazýlýmcý/radar ekraný yazý tipi */
+    box-shadow: 0 0 15px rgba(0, 255, 204, 0.3); /* Etrafýna hafif neon ýþýma */
+}
+
+    #bilgi-paneli h3 {
+        margin: 0 0 10px 0;
+        font-size: 16px;
+        border-bottom: 1px solid #00ffcc;
+        padding-bottom: 5px;
+    }
+
+    #bilgi-paneli p {
+        margin: 5px 0;
+        font-size: 14px;
+    }
